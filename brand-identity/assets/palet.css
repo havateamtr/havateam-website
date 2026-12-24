@@ -1,0 +1,7 @@
+:root{--gok:#1A90C8;--derin:#0F6A99;--gece:#0A2540;--pist:#555B63;--bulut:#EEF4F8;--hilal:#E30A17;}
+
+/* Koyu tema: --gece-arkaplan ana arka plan (dark mode ve havateam.tr), --gece navigasyon ve kart yüzeyi, --koyu-yuzey yükseltilmiş kart ve paneller, --kenarlik kenarlık ve ayırıcılar. --gece-arkaplan ile --gece birbirinin yerine kullanılmaz. */
+:root{--gece-arkaplan:#071B30;--koyu-yuzey:#0F2D4A;--kenarlik:#1D3B57;}
+
+/* Tipografi: logotip ve başlıklar Exo 2 ExtraBold Italic, gövde ve arayüz Barlow. */
+:root{--yazi-baslik:'Exo 2',sans-serif;--yazi-govde:'Barlow',sans-serif;}

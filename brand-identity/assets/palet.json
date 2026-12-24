@@ -1,0 +1,162 @@
+{
+  "marka": "havateam.tr",
+  "renkler": [
+    {
+      "ad": "Gökyüzü Mavisi",
+      "hex": "#1A90C8",
+      "rgb": [
+        26,
+        144,
+        200
+      ],
+      "rol": "ana marka rengi, bağlantılar ve vurgular",
+      "cmyk": [
+        87,
+        28,
+        0,
+        22
+      ]
+    },
+    {
+      "ad": "Derin Mavi",
+      "hex": "#0F6A99",
+      "rgb": [
+        15,
+        106,
+        153
+      ],
+      "rol": "düğmeler ve beyaz zemin üstü metin",
+      "cmyk": [
+        90,
+        31,
+        0,
+        40
+      ]
+    },
+    {
+      "ad": "Gece Lacivert",
+      "hex": "#0A2540",
+      "rgb": [
+        10,
+        37,
+        64
+      ],
+      "rol": "ana metin, navigasyon ve kart yüzeyleri; Gece Arka Planı yerine kullanılmaz",
+      "cmyk": [
+        84,
+        42,
+        0,
+        75
+      ]
+    },
+    {
+      "ad": "Pist Grisi",
+      "hex": "#555B63",
+      "rgb": [
+        85,
+        91,
+        99
+      ],
+      "rol": "ikincil metin ve ayırıcılar",
+      "cmyk": [
+        14,
+        8,
+        0,
+        61
+      ]
+    },
+    {
+      "ad": "Bulut",
+      "hex": "#EEF4F8",
+      "rgb": [
+        238,
+        244,
+        248
+      ],
+      "rol": "açık zemin ve kart yüzeyleri",
+      "cmyk": [
+        4,
+        2,
+        0,
+        3
+      ]
+    },
+    {
+      "ad": "Hilal Kırmızısı",
+      "hex": "#E30A17",
+      "rgb": [
+        227,
+        10,
+        23
+      ],
+      "rol": "nadir küçük vurgu",
+      "cmyk": [
+        0,
+        96,
+        90,
+        11
+      ]
+    },
+    {
+      "ad": "Gece Arka Planı",
+      "hex": "#071B30",
+      "rgb": [
+        7,
+        27,
+        48
+      ],
+      "rol": "koyu temanın ana arka planı: kurumsal kimlik sayfasının dark mode zemini ve havateam.tr ana web sitesinin koyu tema zemini; Gece Lacivert’ten ayrı bir kullanım rengi",
+      "cmyk": [
+        85,
+        44,
+        0,
+        81
+      ]
+    },
+    {
+      "ad": "Koyu Yüzey",
+      "hex": "#0F2D4A",
+      "rgb": [
+        15,
+        45,
+        74
+      ],
+      "rol": "koyu tema içindeki yükseltilmiş kartlar, paneller ve ikincil yüzeyler",
+      "cmyk": [
+        80,
+        39,
+        0,
+        71
+      ]
+    },
+    {
+      "ad": "Kenarlık",
+      "hex": "#1D3B57",
+      "rgb": [
+        29,
+        59,
+        87
+      ],
+      "rol": "koyu tema kenarlıkları ve ayırıcıları",
+      "cmyk": [
+        67,
+        32,
+        0,
+        66
+      ]
+    }
+  ],
+  "tipografi": {
+    "baslik": "Exo 2",
+    "baslik_stili": "ExtraBold Italic",
+    "baslik_agirligi": 800,
+    "govde": "Barlow",
+    "govde_agirliklari": [
+      400,
+      500,
+      600,
+      700
+    ]
+  },
+  "cmyk_notu": "cmyk değerleri HEX’ten hesaplanmış yaklaşık karşılıklardır; Pantone eşleşmesi ve baskı provası matbaa ile onaylanmalıdır."
+}

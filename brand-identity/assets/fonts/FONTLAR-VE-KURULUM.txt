@@ -1,0 +1,21 @@
+havateam.tr — YAZI TİPİ BİLGİSİ
+
+Bu kimlikte iki yazı tipi ailesi kullanılır:
+1) Exo 2: logotip, başlıklar ve kısa vurgular.
+   Logotip stili: ExtraBold Italic (800).
+   Resmî indirme: https://fonts.google.com/download?family=Exo%202
+   Aile sayfası: https://fonts.google.com/specimen/Exo+2
+
+2) Barlow: gövde metinleri ve kullanıcı arayüzü.
+   Önerilen ağırlıklar: Regular (400), Medium (500), SemiBold (600), Bold (700).
+   Resmî indirme: https://fonts.google.com/download?family=Barlow
+   Aile sayfası: https://fonts.google.com/specimen/Barlow
+
+İki aile de SIL Open Font License 1.1 kapsamındadır.
+İndirilen ZIP dosyalarını açıp yazı tiplerini kurun. Windows’ta TTF dosyalarına sağ tıklayıp “Yükle” seçeneğini kullanabilirsiniz.
+
+Logo dosyalarındaki (SVG ve PNG) yazılar harf eğrisine çevrilmiştir; bu dosyaları kullanmak için yazı tipi kurmanız gerekmez.
+Yazı tiplerini yalnızca kendiniz yeni başlık veya metin yazacaksanız kurun.
+
+Not: Yazı tipi dosyaları bu paketin içine gömülmemiştir; indirme bağlantıları resmî kaynaklara aittir.
+Yazı tipi yazılımları tek başına satılamaz.
